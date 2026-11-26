@@ -1,0 +1,35 @@
+{
+    "timestamp": "2026-11-24T22:43:20.084982",
+    "input_file": "C:\\Users\\Samyak Jain\\OneDrive\\Desktop\\Project_5\\sales-dashboard\\data\\raw\\raw_retail_sales.csv",
+    "output_file": "C:\\Users\\Samyak Jain\\OneDrive\\Desktop\\Project_5\\sales-dashboard\\data\\processed\\cleaned_retail_sales.csv",
+    "initial_rows": 50250,
+    "final_rows": 49980,
+    "rows_removed": 270,
+    "retention_rate_pct": 99.46,
+    "initial_duplicates": 244,
+    "duplicates_removed": 245,
+    "initial_nulls": {
+        "city": 120,
+        "discount": 80,
+        "profit": 50
+    },
+    "final_nulls": {},
+    "cleaning_actions": [
+        "Trimmed whitespace and normalized string representations across categorical attributes.",
+        "Removed 245 exact duplicate records.",
+        "Imputed 120 missing city values using state modal locations.",
+        "Imputed 80 missing discounts with default 0.0.",
+        "Handled 35 quantity anomalies (filtered negatives, capped extreme typos at 10).",
+        "Reconstructed 50 missing profit values based on cost models."
+    ],
+    "financial_summary": {
+        "total_net_sales": 36370088.44,
+        "total_profit": 5097616.12,
+        "overall_profit_margin_pct": 14.02,
+        "total_quantity_sold": 105449,
+        "unique_orders": 43436,
+        "unique_customers": 3499,
+        "date_range_start": "2023-01-01",
+        "date_range_end": "2025-10-02"
+    }
+}
